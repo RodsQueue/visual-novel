@@ -1,11 +1,11 @@
-[gd_scene load_steps=3 format=3 uid="uid://dnvyvgwv55b8p"]
+[gd_scene format=3 uid="uid://dnvyvgwv55b8p"]
 
 [ext_resource type="Script" uid="uid://n288mtqr8p3u" path="res://scripts/character.gd" id="1_fio2d"]
 [ext_resource type="SpriteFrames" uid="uid://bmges63oqpjj5" path="res://sprites/blue_frames.tres" id="2_6megk"]
 
-[node name="Character" type="Node2D"]
+[node name="Character" type="Node2D" unique_id=275069821]
 script = ExtResource("1_fio2d")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=274024575]
 sprite_frames = ExtResource("2_6megk")
 animation = &"talk"

@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=5 format=3 uid="uid://bmges63oqpjj5"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://bmges63oqpjj5"]
 
 [ext_resource type="Texture2D" uid="uid://dlb2ijdhbl8ps" path="res://art/characters/talk_blue.png" id="1_wm38c"]
 
