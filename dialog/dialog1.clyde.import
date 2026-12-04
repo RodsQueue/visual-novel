@@ -1,0 +1,14 @@
+[remap]
+
+importer="clyde.dialogue"
+type="ClydeDialogueFile"
+uid="uid://dav6qsymyh4gh"
+path="res://.godot/imported/dialog1.clyde-84514d03f2a268e3666b0c666f7e3f13.res"
+
+[deps]
+
+source_file="res://dialog/dialog1.clyde"
+dest_files=["res://.godot/imported/dialog1.clyde-84514d03f2a268e3666b0c666f7e3f13.res"]
+
+[params]
+

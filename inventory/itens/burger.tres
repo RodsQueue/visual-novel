@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InvItem" load_steps=3 format=3 uid="uid://6v11x0coceq4"]
+
+[ext_resource type="Script" uid="uid://bpp5nvfkqeqgi" path="res://inventory/inventory_item.gd" id="1_t42cd"]
+[ext_resource type="Texture2D" uid="uid://4n465efr8dji" path="res://art/burger.png" id="2_msc52"]
+
+[resource]
+script = ExtResource("1_t42cd")
+name = "burger"
+texture = ExtResource("2_msc52")
+quantity = 1

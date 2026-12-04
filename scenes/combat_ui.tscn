@@ -1,0 +1,66 @@
+[gd_scene load_steps=6 format=3 uid="uid://drjj73midxw8n"]
+
+[ext_resource type="Script" uid="uid://bqq74i8cnbtl2" path="res://scripts/combat_ui.gd" id="1_tsoly"]
+[ext_resource type="Resource" uid="uid://cs3ysecxav6e4" path="res://inventory/playerInv.tres" id="2_sm1d2"]
+[ext_resource type="Resource" uid="uid://6v11x0coceq4" path="res://inventory/itens/burger.tres" id="3_du22b"]
+[ext_resource type="Resource" uid="uid://bod3q3a02yayn" path="res://inventory/itens/apple.tres" id="4_whhmw"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_fyfdg"]
+size = Vector2(20, 20)
+
+[node name="CombatUI" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_tsoly")
+inv = ExtResource("2_sm1d2")
+burger = ExtResource("3_du22b")
+apple = ExtResource("4_whhmw")
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 0
+offset_right = 138.0
+offset_bottom = 66.0
+columns = 2
+
+[node name="AtkBtn" type="MenuButton" parent="GridContainer"]
+layout_mode = 2
+text = "ATTACK"
+item_count = 2
+popup/item_0/text = "INSERIR"
+popup/item_0/icon = SubResource("PlaceholderTexture2D_fyfdg")
+popup/item_0/id = 0
+popup/item_1/text = "AUTOMÁTICO"
+popup/item_1/id = 1
+
+[node name="DefBtn" type="MenuButton" parent="GridContainer"]
+layout_mode = 2
+text = "DEFESA"
+
+[node name="ItmBtn" type="MenuButton" parent="GridContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "ITEM"
+
+[node name="RunBtn" type="MenuButton" parent="GridContainer"]
+layout_mode = 2
+text = "FUGIR"
+
+[node name="Bapp" type="Button" parent="."]
+layout_mode = 0
+offset_left = 474.0
+offset_top = 128.0
+offset_right = 566.0
+offset_bottom = 159.0
+text = "BUY APPLE"
+
+[node name="Bbur" type="Button" parent="."]
+layout_mode = 0
+offset_left = 474.0
+offset_top = 189.0
+offset_right = 566.0
+offset_bottom = 220.0
+text = "BUY BURGER"
+
+[connection signal="toggled" from="GridContainer/ItmBtn" to="." method="_on_itm_btn_toggled"]
+[connection signal="pressed" from="Bapp" to="." method="_on_bapp_pressed"]
+[connection signal="pressed" from="Bbur" to="." method="_on_bbur_pressed"]

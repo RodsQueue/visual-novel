@@ -1,0 +1,37 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3 uid="uid://bmges63oqpjj5"]
+
+[ext_resource type="Texture2D" uid="uid://dlb2ijdhbl8ps" path="res://art/characters/talk_blue.png" id="1_wm38c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vqhfc"]
+atlas = ExtResource("1_wm38c")
+region = Rect2(0, 0, 182, 266)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30d6d"]
+atlas = ExtResource("1_wm38c")
+region = Rect2(0, 0, 182, 266)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awewp"]
+atlas = ExtResource("1_wm38c")
+region = Rect2(182, 0, 182, 266)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vqhfc")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_30d6d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awewp")
+}],
+"loop": true,
+"name": &"talk",
+"speed": 7.0
+}]

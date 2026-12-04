@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Inventory" load_steps=4 format=3 uid="uid://cs3ysecxav6e4"]
+
+[ext_resource type="Script" uid="uid://bpp5nvfkqeqgi" path="res://inventory/inventory_item.gd" id="1_t4gat"]
+[ext_resource type="Resource" uid="uid://bod3q3a02yayn" path="res://inventory/itens/apple.tres" id="2_bf041"]
+[ext_resource type="Script" uid="uid://0p00dcwfelsq" path="res://scripts/inventory.gd" id="4_k45j6"]
+
+[resource]
+script = ExtResource("4_k45j6")
+itens = Array[ExtResource("1_t4gat")]([ExtResource("2_bf041")])
